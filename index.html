@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Listings PH — Homes &amp; Listings for Sale &amp; Rent</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#0b1020;color:#e8ecf8;line-height:1.6}
+    .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+    header{background:linear-gradient(135deg,#1a2340,#0b1020);border-bottom:1px solid #232d4d;padding:20px 0}
+    .logo{font-weight:700;font-size:1.3rem;color:#5b8cff}
+    nav{display:flex;gap:32px;align-items:center;font-size:.9rem;color:#9aa5c3}
+    nav a{color:#9aa5c3;text-decoration:none}
+    nav a:hover{color:#fff}
+    .hero{padding:80px 0;text-align:center;background:linear-gradient(rgba(255,255,255,.05),rgba(255,255,255,.02))}
+    .hero h1{font-size:2.8rem;margin-bottom:12px;background:linear-gradient(90deg,#fff 0%,var(--accent) 35%,var(--accent2) 65%,#fff 100%);
+      background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{color:var(--muted);margin-bottom:30px;font-size:1.1rem}
+    .search-bar{max-width:560px;margin:0 auto 40px;padding:24px;background:rgba(19,26,48,.7);border-radius:12px;border:1px solid #232d4d}
+    .search-bar input{width:100%;padding:12px 16px;border:none;border-radius:8;font:inherit;background:#0d1225;color:#e8ecf8}
+    .search-bar button{margin-left:12;padding:12px 24px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;border-radius:8;font:inherit;font-weight:600}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:40px}
+    .listing-card{background:rgba(19,26,48,.72);backdrop-filter:blur(6px);border:1px solid #232d4d;border-radius:14px overflow:hidden;transition:transform .3s,border-color .3s}
+    .listing-card:hover{border-color:rgba(91,140,255,.55);transform:translateY(-4px)}
+    .listing-img{width:100%;height:200px;background:#1e253a;position:relative;overflow:hidden}
+    .listing-img::after{content:"";position:absolute;bottom:0;left:0;width:100%;height:40%;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+    .listing-info{padding:20px}
+    .listing-info h3{margin-bottom:4px;font-size:1.1rem}
+    .listing-info p{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+    .price{color:#5b8cff;font-weight:700;font-size:1.2rem;margin-bottom:4px}
+    .location{color:var(--muted);font-size:.85rem}
+    .cta{display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:10px 20px;border-radius:9px;font-size:.85rem;font-weight:600;margin-top:12px;text-decoration:none}
+    .featured{background:rgba(91,140,255,.14);border:1px solid rgba(91,140,255,.35);padding:20px}
+    .featured h3{margin-bottom:8px}
+    footer{padding:26px 0;color:var(--muted);font-size:.85rem;text-align:center;border-top:1px solid #232d4d}
+    @media(max-width:768px){.hero h1{font-size:1.9rem}}
+  </style>
+  <meta name="description" content="Property listings and homes for sale/rent in the Philippines. Search by location, price range, and property type. Free listings for homeowners.">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Property.<span>PH</span></div>
+    <nav>
+      <a href="#search">Search</a>
+      <a href="#featured">Featured</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Find Your Next Home</h1>
+    <p>Browse houses, condos, and lots for sale and rent across the Philippines. Filter by location, price, and property type.</p>
+    <div class="search-bar">
+      <input type="text" placeholder="Location (city/municipality)">
+      <button>Search Listings</button>
+    </div>
+  </div>
+</section>
+
+<section id="search" class="section">
+  <div class="wrap">
+    <h2>Search Results</h2>
+    <div class="grid">
+      <!-- Listing cards will be dynamically generated -->
+      <div class="listing-card featured">
+        <div class="listing-img"></div>
+        <div class="listing-info">
+          <h3>Modern House &amp; Lot - Ayala Alabang</h3>
+          <div class="price">₱8,500,000</div>
+          <div class="location">Muntinlupa, Metro Manila</div>
+          <a class="cta" href="#">View Details →</a>
+        </div>
+      </div>
+      <div class="listing-card">
+        <div class="listing-img"></div>
+        <div class="listing-info">
+          <h3>Condo Unit - BGC</h3>
+          <div class="price">₱3,200,000</div>
+          <div class="location">Taguig, Metro Manila</div>
+          <a class="cta" href="#">View Details →</a>
+        </div>
+      </div>
+      <div class="listing-card">
+        <div class="listing-img"></div>
+        <div class="listing-info">
+          <h3>Townhouse - Quezon City</h3>
+          <div class="price">₱4,500,000</div>
+          <div class="location">Quezon City, Metro Manila</div>
+          <a class="cta" href="#">View Details →</a>
+        </div>
+      </div>
+      <div class="listing-card">
+        <div class="listing-img"></div>
+        <div class="listing-info">
+          <h3>Lot for Sale - Laguna</h3>
+          <div class="price">₱1,200,000</div>
+          <div class="location">San Pablo, Laguna</div>
+          <a class="cta" href="#">View Details →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="featured" class="section" style="background:rgba(19,26,48,.55)">
+  <div class="wrap">
+    <h2>Featured <span>Listings</span></h2>
+    <div class="featured">
+      <h3>Luxury Home in the Philippines</h3>
+      <p>5-bedroom property with pool, garden, and panoramic view. Perfect for large families.</p>
+      <a class="cta" href="#">Learn More →</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="wrap">
+    <h2>About <span>This Site</span></h2>
+    <div class="card">
+      <p>This property search platform helps Filipinos find homes that fit their budget and lifestyle. Whether you're looking to buy your first home or invest in real estate, you'll find listings with clear photos, honest descriptions, and fair pricing.</p>
+      <p><strong>Coverage:</strong> Metro Manila, Luzon, Visayas, Mindanao · <strong>Price Range:</strong> ₱500K – ₱50M+</p>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Nelvin Faustino — Property Listings PH</footer>
+
+</body>
+</html>
